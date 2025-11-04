@@ -1,0 +1,11 @@
+[
+  {
+    "transaction_id": "TXN001",
+    "user_id": "1",
+    "type": "income",
+    "amount": 12000.0,
+    "category": "Odoo",
+    "description": "Odoo dev",
+    "date": "2002-03-14"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "user_id": "1",
+    "name": "Abdo",
+    "password": "123",
+    "currency": "USD",
+    "budget": 0.0,
+    "goal": 0.0
+  }
+]
